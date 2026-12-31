@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0-alpha.1",
-  "notes": "Jamvi 0.2.0-alpha.1, the first alpha for Apple silicon Macs (macOS 13 or newer). Signed ad hoc, not notarized yet.",
-  "pub_date": "2026-12-31T12:45:50Z",
+  "version": "0.2.0-alpha.2",
+  "notes": "Jamvi 0.2.0-alpha.2 for Apple silicon Macs (macOS 13 or newer), with a disk image for a first install. Signed ad hoc, not notarized yet.",
+  "pub_date": "2026-12-31T14:15:57Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVHV6Qkh4a3drcElobklPU0dKSm9yQ2tGbTEwcnZjVUpMVy9NUit0S2RJVTRkaWdQQllhTm1ocW44Zkxpc0Njc3pBVXJnL1I2MktjN201aVprdDh6NnNhRk0vTGlNand3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIxMTQ3CWZpbGU6SmFtdmkuYXBwLnRhci5negpzTmdoMG51Ris1aFJ4dU41Ym45RnBSYVE3SUFvQytNQ2tCdmU3ZWZQdWdtV1VJUndZVlpJdDQxWXNIQkpFeUsrSkorY0dDcW94ODBVSkg0V1ZuVXhCZz09Cg==",
-      "url": "https://github.com/ericwafula/jamvi-releases/releases/download/v0.2.0-alpha.1/Jamvi-0.2.0-alpha.1-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVHV6Qkh4a3drcER4WkEzZjE4UU5uUURNcVc2bUd0TytPTVo2Nm9pYm1NZjd0L0hpazVndGFhUjJxNEZ2dlpoWTcraGVvYXdIbXk1M3hnelZpWVgydExzSldseFFhL3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzI2NTQxCWZpbGU6SmFtdmkuYXBwLnRhci5nego0T0pNenlabUNES3R5em9TM3JDWUNjcStWVE9HWXd3ZFBKdTVTTTFvdGo1MEFSRUZqTzhHWVhLN3pIZmZITVdoSGgvZVRGVk8rSlRUREppRVg3K1REUT09Cg==",
+      "url": "https://github.com/ericwafula/jamvi-releases/releases/download/v0.2.0-alpha.2/Jamvi-0.2.0-alpha.2-arm64.app.tar.gz"
     }
   }
 }
